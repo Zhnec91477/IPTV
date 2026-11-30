@@ -1433,8 +1433,11 @@ https://live-uvelirochka.cdnvideo.ru/uvelirochka/uvelirochka_720p3/playlist.m3u8
 http://s7.merlive.am/Karusel/index.m3u8
 #EXTINF:-1 tvg-id="Carousel.ru@SD" tvg-name="Карусель" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/0f4550e60f2708b9.png" group-title="HD Детские",Карусель HD (резерв 1)
 #EXTGRP:HD Детские
+https://stream.russian-tv.com/stream?channel=karusel
+#EXTINF:-1 tvg-id="Carousel.ru@SD" tvg-name="Карусель" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/0f4550e60f2708b9.png" group-title="HD Детские",Карусель HD (резерв 2)
+#EXTGRP:HD Детские
 https://streaming102.interskytech.com/live/232.m3u8
-#EXTINF:-1 tvg-id="Carousel.ru@Plus4" tvg-name="Карусель" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/0f4550e60f2708b9.png" group-title="HD Детские",Карусель HD (резерв 2)
+#EXTINF:-1 tvg-id="Carousel.ru@Plus4" tvg-name="Карусель" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/0f4550e60f2708b9.png" group-title="HD Детские",Карусель HD (резерв 3)
 #EXTGRP:HD Детские
 http://185.37.150.46/Karusel/index.m3u8
 #EXTINF:-1 tvg-id="DetvoraPlus.ru@HD" tvg-name="ДетвораПлюс" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/56ce148b42b0ceb4.png" group-title="HD Детские",ДетвораПлюс HD
