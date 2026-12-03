@@ -451,9 +451,6 @@ http://origin5.mediacdn.ru/live/prodvizhenie_new/index.m3u8
 #EXTINF:-1 tvg-id="RZDTV.ru@SD" tvg-name="РЖД ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/8ba3124f8f42d296.png" group-title="Федеральные",РЖД ТВ
 #EXTGRP:Федеральные
 http://hls.tva.cdnvideo.ru/tva/tva.sdp/playlist.m3u8
-#EXTINF:-1 tvg-id="SvetloeTV.by@SD" tvg-name="Светлое ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ca71db871bf7a0ec.png" group-title="Федеральные",Светлое ТВ
-#EXTGRP:Федеральные
-http://46.53.200.153:7777/play/svetloetv/index.m3u8
 #EXTINF:-1 tvg-id="Soyuz.ru@SD" tvg-name="Союз" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/8d28c0135ac2335d.png" group-title="Федеральные",Союз
 #EXTGRP:Федеральные
 https://hls-tvsoyuz.cdnvideo.ru/tvsoyuz/soyuz/playlist.m3u8
@@ -526,28 +523,13 @@ https://cdn.rostelekom-tv.xyz/live/nF4sFCa49nFPHSF_.m3u8
 #EXTINF:-1 tvg-id="VelvetScary.ru@HD" tvg-name="Velvet. Ужасы" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/dedd1bfda6482f90.png" group-title="HD Кино и сериалы",Velvet. Ужасы HD
 #EXTGRP:HD Кино и сериалы
 https://cdn.rostelekom-tv.xyz/live/NImhIFLevxCbtcP-.m3u8
-#EXTINF:-1 tvg-id="vijuTV1000romantica.ru@HD" tvg-name="viju TV1000 romantica" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/e7f806e226b40cd7.png" group-title="HD Кино и сериалы",viju TV1000 romantica HD
-#EXTGRP:HD Кино и сериалы
-http://46.53.200.153:7777/play/Viju_Drama/index.m3u8
-#EXTINF:-1 tvg-id="vijuTV1000novella.ru@HD" tvg-name="viju TV1000 новелла" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/bc438e7e072403b8.png" group-title="HD Кино и сериалы",viju TV1000 новелла HD
-#EXTGRP:HD Кино и сериалы
-http://46.53.200.153:7777/play/VIJU_TV_1000_novella/index.m3u8
 #EXTINF:-1 tvg-id="vijuPlusMegahit.ru@HD" tvg-name="viju+ Megahit" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f28f5c8b48b49543.png" group-title="HD Кино и сериалы",viju+ Megahit HD
-#EXTGRP:HD Кино и сериалы
-http://46.53.200.153:7777/play/Viju_Megahit_HD/index.m3u8
-#EXTINF:-1 tvg-id="vijuPlusMegahit.ru@HD" tvg-name="viju+ Megahit" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f28f5c8b48b49543.png" group-title="HD Кино и сериалы",viju+ Megahit HD (резерв 1)
 #EXTGRP:HD Кино и сериалы
 http://stream.mcquack.net/200/index.m3u8
 #EXTINF:-1 tvg-id="vijuPlusPremiere.ru@HD" tvg-name="viju+ Premiere" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f939a6a36632d1fc.png" group-title="HD Кино и сериалы",viju+ Premiere HD
 #EXTGRP:HD Кино и сериалы
-http://46.53.200.153:7777/play/Viju_Premiere/index.m3u8
-#EXTINF:-1 tvg-id="vijuPlusPremiere.ru@HD" tvg-name="viju+ Premiere" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f939a6a36632d1fc.png" group-title="HD Кино и сериалы",viju+ Premiere HD (резерв 1)
-#EXTGRP:HD Кино и сериалы
 http://stream.mcquack.net/202/index.m3u8
 #EXTINF:-1 tvg-id="vijuPlusSerial.ru@HD" tvg-name="viju+ Serial" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/98c601c075695b69.png" group-title="HD Кино и сериалы",viju+ Serial HD
-#EXTGRP:HD Кино и сериалы
-http://46.53.200.153:7777/play/Viju_Serial_HD/index.m3u8
-#EXTINF:-1 tvg-id="vijuPlusSerial.ru@HD" tvg-name="viju+ Serial" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/98c601c075695b69.png" group-title="HD Кино и сериалы",viju+ Serial HD (резерв 1)
 #EXTGRP:HD Кино и сериалы
 http://stream.mcquack.net/311/index.m3u8
 #EXTINF:-1 tvg-id="Balabol.ru@SD" tvg-name="Балабол" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/99dab89ecb3032c4.png" group-title="HD Кино и сериалы",Балабол HD
@@ -616,9 +598,6 @@ https://cdn-dvr.ntv.ru/5_minut_tishiny/index.m3u8
 https://cdn-dvr.ntv.ru/Pes/index.m3u8
 #EXTINF:-1 tvg-id="Saphire.ru@SD" tvg-name="Сапфир" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/2930b896953e2555.png" group-title="HD Кино и сериалы",Сапфир HD
 #EXTGRP:HD Кино и сериалы
-http://46.53.200.153:7777/play/Sapfir_HD/index.m3u8
-#EXTINF:-1 tvg-id="Saphire.ru@SD" tvg-name="Сапфир" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/2930b896953e2555.png" group-title="HD Кино и сериалы",Сапфир HD (резерв 1)
-#EXTGRP:HD Кино и сериалы
 http://77.232.131.211/Sapfir/manifest.m3u8
 #EXTINF:-1 tvg-id="Skorayapomoshch.ru@SD" tvg-name="Скорая помощь" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/00af74f8b608d73a.png" group-title="HD Кино и сериалы",Скорая помощь HD
 #EXTGRP:HD Кино и сериалы
@@ -667,11 +646,8 @@ https://fs.uplink.kz/kinohit/mono.m3u8?token=onlinetv
 http://flussonic.linkintel.ru/amedia-hit/index.m3u8
 #EXTINF:-1 tvg-id="vijuTV1000action.ru@SD" tvg-name="viju TV1000 action" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/40fc4fdbb012a786.png" group-title="Кино и сериалы",viju TV1000 action
 #EXTGRP:Кино и сериалы
-http://46.53.200.153:7777/play/a01h/index.m3u8
-#EXTINF:-1 tvg-id="vijuTV1000action.ru@SD" tvg-name="viju TV1000 action" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/40fc4fdbb012a786.png" group-title="Кино и сериалы",viju TV1000 action (резерв 1)
-#EXTGRP:Кино и сериалы
 http://stream.mcquack.net/100/index.m3u8
-#EXTINF:-1 tvg-id="vijuTV1000action.ru@SD" tvg-name="viju TV1000 action" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/40fc4fdbb012a786.png" group-title="Кино и сериалы",viju TV1000 action (резерв 2)
+#EXTINF:-1 tvg-id="vijuTV1000action.ru@SD" tvg-name="viju TV1000 action" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/40fc4fdbb012a786.png" group-title="Кино и сериалы",viju TV1000 action (резерв 1)
 #EXTGRP:Кино и сериалы
 https://fs.uplink.kz/viju_tv1000_action/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="DomkinoPremium.ru@SD" tvg-name="Дом кино Премиум" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f3021a86a45c193e.png" group-title="Кино и сериалы",Дом кино Премиум
@@ -739,17 +715,11 @@ https://fs.uplink.kz/start_world/mono.m3u8?token=onlinetv
 http://213.91.179.28:8000/play/a0bx
 #EXTINF:-1 tvg-id="vijuTV1000.ru@SD" tvg-name="viju TV1000" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ad62f7fa186d6944.png" group-title="Кино и сериалы",viju TV1000
 #EXTGRP:Кино и сериалы
-http://46.53.200.153:7777/play/TV_1000/index.m3u8
-#EXTINF:-1 tvg-id="vijuTV1000.ru@SD" tvg-name="viju TV1000" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ad62f7fa186d6944.png" group-title="Кино и сериалы",viju TV1000 (резерв 1)
-#EXTGRP:Кино и сериалы
 http://stream.mcquack.net/110/index.m3u8
-#EXTINF:-1 tvg-id="vijuTV1000.ru@SD" tvg-name="viju TV1000" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ad62f7fa186d6944.png" group-title="Кино и сериалы",viju TV1000 (резерв 2)
+#EXTINF:-1 tvg-id="vijuTV1000.ru@SD" tvg-name="viju TV1000" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ad62f7fa186d6944.png" group-title="Кино и сериалы",viju TV1000 (резерв 1)
 #EXTGRP:Кино и сериалы
 https://fs.uplink.kz/viju_tv1000/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="vijuTV1000russkoe.ru@SD" tvg-name="viju TV1000 русское" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/20c92b4cdbf198e4.png" group-title="Кино и сериалы",viju TV1000 русское
-#EXTGRP:Кино и сериалы
-http://46.53.200.153:7777/play/a01g/index.m3u8
-#EXTINF:-1 tvg-id="vijuTV1000russkoe.ru@SD" tvg-name="viju TV1000 русское" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/20c92b4cdbf198e4.png" group-title="Кино и сериалы",viju TV1000 русское (резерв 1)
 #EXTGRP:Кино и сериалы
 https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="A2.ru@SD" tvg-name="А2" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f04690c7b43d34f5.png" group-title="Кино и сериалы",А2
@@ -872,9 +842,6 @@ http://stream.mcquack.net/107/index.m3u8
 #EXTINF:-1 tvg-id="Muzhskoekino.ru@SD" tvg-name="Мужское кино" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/1a022e40c95066b6.png" group-title="Кино и сериалы",Мужское кино (резерв 1)
 #EXTGRP:Кино и сериалы
 https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="NashKinopokaz.ru@HD" tvg-name="Наш Кинопоказ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/55a53ed722f98ebe.png" group-title="Кино и сериалы",Наш Кинопоказ
-#EXTGRP:Кино и сериалы
-http://46.53.200.153:7777/play/SRT_Nash_kinopokaz/index.m3u8
 #EXTINF:-1 tvg-id="Nashe.ru@HD" tvg-name="Наше" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/c9005f32d142eee6.png" group-title="Кино и сериалы",Наше
 #EXTGRP:Кино и сериалы
 http://stream.mcquack.net/217/index.m3u8
@@ -949,9 +916,6 @@ https://fs.uplink.kz/tvxxi/mono.m3u8?token=onlinetv
 https://fs.uplink.kz/dom_kino/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="TV21International.ru@SD" tvg-name="TV 21 International" tvg-logo="https://ibb.co/BH6CZx3K" group-title="Кино и сериалы",TV 21 International
 #EXTGRP:Кино и сериалы
-http://46.53.200.153:7777/play/TV-21M/index.m3u8
-#EXTINF:-1 tvg-id="TV21International.ru@SD" tvg-name="TV 21 International" tvg-logo="https://ibb.co/BH6CZx3K" group-title="Кино и сериалы",TV 21 International (резерв 1)
-#EXTGRP:Кино и сериалы
 http://stream.mcquack.net/152/index.m3u8
 #EXTINF:-1 tvg-id="Belarus5.by@SD" tvg-name="Беларусь 5" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/3e6aa5720cf8a774.png" group-title="HD Спортивные",Беларусь 5 HD
 #EXTGRP:HD Спортивные
@@ -980,18 +944,12 @@ https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8
 #EXTINF:-1 tvg-id="OkkoPrajmSport.ru@SD" tvg-name="Okko Прайм Спорт" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ed833ecb0325dcdc.png" group-title="HD Спортивные",Okko Прайм Спорт HD
 #EXTGRP:HD Спортивные
 http://stream.mcquack.net/493/index.m3u8
-#EXTINF:-1 tvg-id="RussianExtremeUltra.ru@SD" tvg-name="Russian Extreme Ultra" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/2380c5bfd630fc0a.png" group-title="HD Спортивные",Russian Extreme Ultra HD
-#EXTGRP:HD Спортивные
-http://46.53.200.153:7777/play/test_krask1/index.m3u8
 #EXTINF:-1 tvg-id="UDAR.ru@SD" tvg-name="UDAR" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/bb158c17c0eab5c5.png" group-title="HD Спортивные",UDAR HD
 #EXTGRP:HD Спортивные
 http://5.188.159.128:8070/udar/index.m3u8
 #EXTINF:-1 tvg-id="UDAR.ru@SD" tvg-name="UDAR" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/bb158c17c0eab5c5.png" group-title="HD Спортивные",UDAR HD (резерв 1)
 #EXTGRP:HD Спортивные
 http://stream.mcquack.net/279/index.m3u8
-#EXTINF:-1 tvg-id="vijuPlusSport.ru@HD" tvg-name="viju+ Sport" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/5d3ca1dfec981264.png" group-title="HD Спортивные",viju+ Sport HD
-#EXTGRP:HD Спортивные
-http://46.53.200.153:7777/play/a01l/index.m3u8
 #EXTINF:-1 tvg-id="AstrahanRuSport.ru@SD" tvg-name="Астрахань.Ru Sport" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/9943171e59021032.png" group-title="HD Спортивные",Астрахань.Ru Sport HD
 #EXTGRP:HD Спортивные
 https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
@@ -1047,9 +1005,6 @@ http://178.124.179.122:8080/Setanta1/index.m3u8
 #EXTGRP:Спортивные
 http://31.148.5.241/Viasat_Sport/index.m3u8
 #EXTINF:-1 tvg-id="vijuPlusSport.ru@SD" tvg-name="viju+ Sport" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/5d3ca1dfec981264.png" group-title="Спортивные",viju+ Sport (резерв 1)
-#EXTGRP:Спортивные
-http://46.53.200.153:7777/play/Viasat_Sport/index.m3u8
-#EXTINF:-1 tvg-id="vijuPlusSport.ru@SD" tvg-name="viju+ Sport" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/5d3ca1dfec981264.png" group-title="Спортивные",viju+ Sport (резерв 2)
 #EXTGRP:Спортивные
 https://fs.uplink.kz/viju_sport/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="BoksTV.ru@SD" tvg-name="Бокс ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/b1b8a8a336aca45d.png" group-title="Спортивные",Бокс ТВ
@@ -1108,11 +1063,8 @@ http://stream.mcquack.net/205/index.m3u8
 http://dtv.vol.net.ua/National_Geographic-HD/index.m3u8
 #EXTINF:-1 tvg-id="RTGTV.ru@HD" tvg-name="RTG TV" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/51e2579f8f9c7475.png" group-title="HD Познавательные",RTG TV HD
 #EXTGRP:HD Познавательные
-http://46.53.200.153:7777/play/a00u/index.m3u8
-#EXTINF:-1 tvg-id="RTGTV.ru@HD" tvg-name="RTG TV" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/51e2579f8f9c7475.png" group-title="HD Познавательные",RTG TV HD (резерв 1)
-#EXTGRP:HD Познавательные
 http://stream.mcquack.net/164/index.m3u8
-#EXTINF:-1 tvg-id="RTGTV.ru@HD" tvg-name="RTG TV" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/51e2579f8f9c7475.png" group-title="HD Познавательные",RTG TV HD (резерв 2)
+#EXTINF:-1 tvg-id="RTGTV.ru@HD" tvg-name="RTG TV" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/51e2579f8f9c7475.png" group-title="HD Познавательные",RTG TV HD (резерв 1)
 #EXTGRP:HD Познавательные
 http://s7.merlive.am/rtgtv/index.m3u8
 #EXTINF:-1 tvg-id="ShoppingLive.ru@SD" tvg-name="Shopping Live" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/b623b1ad6ece7716.png" group-title="HD Познавательные",Shopping Live HD
@@ -1219,23 +1171,17 @@ http://stream.mcquack.net/124/index.m3u8
 https://fs.uplink.kz/moya_planeta/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="vijuHistory.ru@SD" tvg-name="viju History" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ac4b77369be0c7f1.png" group-title="Познавательные",viju History
 #EXTGRP:Познавательные
-http://46.53.200.153:7777/play/a01j/index.m3u8
+http://178.124.179.122:8080/HistoryHD/index.m3u8
 #EXTINF:-1 tvg-id="vijuHistory.ru@SD" tvg-name="viju History" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ac4b77369be0c7f1.png" group-title="Познавательные",viju History (резерв 1)
 #EXTGRP:Познавательные
-http://178.124.179.122:8080/HistoryHD/index.m3u8
-#EXTINF:-1 tvg-id="vijuHistory.ru@SD" tvg-name="viju History" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ac4b77369be0c7f1.png" group-title="Познавательные",viju History (резерв 2)
-#EXTGRP:Познавательные
 http://stream.mcquack.net/101/index.m3u8
-#EXTINF:-1 tvg-id="vijuHistory.ru@SD" tvg-name="viju History" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ac4b77369be0c7f1.png" group-title="Познавательные",viju History (резерв 3)
+#EXTINF:-1 tvg-id="vijuHistory.ru@SD" tvg-name="viju History" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ac4b77369be0c7f1.png" group-title="Познавательные",viju History (резерв 2)
 #EXTGRP:Познавательные
 https://fs.uplink.kz/viju_history/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="vijuExplore.ru@SD" tvg-name="viju Explore" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/34547d976abadde3.png" group-title="Познавательные",viju Explore
 #EXTGRP:Познавательные
-http://46.53.200.153:7777/play/a01i/index.m3u8
-#EXTINF:-1 tvg-id="vijuExplore.ru@SD" tvg-name="viju Explore" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/34547d976abadde3.png" group-title="Познавательные",viju Explore (резерв 1)
-#EXTGRP:Познавательные
 http://stream.mcquack.net/239/index.m3u8
-#EXTINF:-1 tvg-id="vijuExplore.ru@SD" tvg-name="viju Explore" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/34547d976abadde3.png" group-title="Познавательные",viju Explore (резерв 2)
+#EXTINF:-1 tvg-id="vijuExplore.ru@SD" tvg-name="viju Explore" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/34547d976abadde3.png" group-title="Познавательные",viju Explore (резерв 1)
 #EXTGRP:Познавательные
 https://fs.uplink.kz/viju_explore/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="365daysTV.ru@SD" tvg-name="365 дней ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/14d98a798ee8ab99.png" group-title="Познавательные",365 дней ТВ
@@ -1288,9 +1234,6 @@ http://serv30.vintera.tv:8081/shoppinglive/shoppinglive_stream/playlist.m3u8
 #EXTGRP:Познавательные
 http://s7.merlive.am/tlc/index.m3u8
 #EXTINF:-1 tvg-id="vijuNature.ru@SD" tvg-name="viju Nature" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/cc368afea3e23906.png" group-title="Познавательные",viju Nature
-#EXTGRP:Познавательные
-http://46.53.200.153:7777/play/a01k/index.m3u8
-#EXTINF:-1 tvg-id="vijuNature.ru@SD" tvg-name="viju Nature" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/cc368afea3e23906.png" group-title="Познавательные",viju Nature (резерв 1)
 #EXTGRP:Познавательные
 https://fs.uplink.kz/viju_nature/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Zoopark.ru@SD" tvg-name="Zooпарк" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/0914828c6838901e.png" group-title="Познавательные",Zooпарк
@@ -1662,9 +1605,6 @@ https://bridgemedia-hls.cdnvideo.ru/hls/live/6aff0d2a81d78600017e02c2/720p.m3u8
 #EXTINF:-1 tvg-id="ClassicMusic.ru@SD" tvg-name="Classic Music" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/650c5569ae56f517.png" group-title="HD Музыкальные / Развлекательные",Classic Music HD
 #EXTGRP:HD Музыкальные / Развлекательные
 http://stream.mcquack.net/312/index.m3u8
-#EXTINF:-1 tvg-id="LiveMusicChannel.ru@HD" tvg-name="Live Music Channel" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/d17d77d4cb65620e.png" group-title="HD Музыкальные / Развлекательные",Live Music Channel HD
-#EXTGRP:HD Музыкальные / Развлекательные
-http://46.53.200.153:7777/play/Live_music_channel/index.m3u8
 #EXTINF:-1 tvg-id="UniverTV.ru@SD" tvg-name="Univer TV" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/d6645163e0e8d94c.png" group-title="HD Музыкальные / Развлекательные",Univer TV HD
 #EXTGRP:HD Музыкальные / Развлекательные
 https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
@@ -1672,9 +1612,6 @@ https://cdn.universmotri.ru/live/smil:univer.smil/playlist.m3u8
 #EXTGRP:HD Музыкальные / Развлекательные
 https://cdn.universmotri.ru/live/smil:mbr.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="vijuPlusComedy.ru@HD" tvg-name="viju+ Comedy" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/438c0eb10b478cb9.png" group-title="HD Музыкальные / Развлекательные",viju+ Comedy HD
-#EXTGRP:HD Музыкальные / Развлекательные
-http://46.53.200.153:7777/play/Viju_Comedy_HD/index.m3u8
-#EXTINF:-1 tvg-id="vijuPlusComedy.ru@HD" tvg-name="viju+ Comedy" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/438c0eb10b478cb9.png" group-title="HD Музыкальные / Развлекательные",viju+ Comedy HD (резерв 1)
 #EXTGRP:HD Музыкальные / Развлекательные
 http://stream.mcquack.net/201/index.m3u8
 #EXTINF:-1 tvg-id="VIVARussia.ru@SD" tvg-name="VIVA Russia" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/7cd433648d5b4e3f.png" group-title="HD Музыкальные / Развлекательные",VIVA Russia HD
@@ -1958,20 +1895,17 @@ https://fs.uplink.kz/tochka_otriva/mono.m3u8?token=onlinetv
 http://s7.merlive.am/Che/index.m3u8
 #EXTINF:-1 tvg-id="ShansonTV.ru@SD" tvg-name="Шансон ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/718e5ef3cfd020fc.png" group-title="Музыкальные / Развлекательные",Шансон ТВ
 #EXTGRP:Музыкальные / Развлекательные
-http://46.53.200.153:7777/play/Shanson_TV/index.m3u8
+http://catchup.videoline.ru/shanson/index.m3u8
 #EXTINF:-1 tvg-id="ShansonTV.ru@SD" tvg-name="Шансон ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/718e5ef3cfd020fc.png" group-title="Музыкальные / Развлекательные",Шансон ТВ (резерв 1)
 #EXTGRP:Музыкальные / Развлекательные
-http://catchup.videoline.ru/shanson/index.m3u8
+https://streaming.thestream.cyou/live/7009.m3u8
 #EXTINF:-1 tvg-id="ShansonTV.ru@SD" tvg-name="Шансон ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/718e5ef3cfd020fc.png" group-title="Музыкальные / Развлекательные",Шансон ТВ (резерв 2)
 #EXTGRP:Музыкальные / Развлекательные
-https://streaming.thestream.cyou/live/7009.m3u8
+https://fs.uplink.kz/shanson/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="ShansonTV.ru@SD" tvg-name="Шансон ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/718e5ef3cfd020fc.png" group-title="Музыкальные / Развлекательные",Шансон ТВ (резерв 3)
 #EXTGRP:Музыкальные / Развлекательные
-https://fs.uplink.kz/shanson/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="ShansonTV.ru@SD" tvg-name="Шансон ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/718e5ef3cfd020fc.png" group-title="Музыкальные / Развлекательные",Шансон ТВ (резерв 4)
-#EXTGRP:Музыкальные / Развлекательные
 https://uiptv.do.am/1ufc/602079679/playlist.m3u8
-#EXTINF:-1 tvg-id="ShansonTV.ru@SD" tvg-name="Шансон ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/718e5ef3cfd020fc.png" group-title="Музыкальные / Развлекательные",Шансон ТВ (резерв 5)
+#EXTINF:-1 tvg-id="ShansonTV.ru@SD" tvg-name="Шансон ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/718e5ef3cfd020fc.png" group-title="Музыкальные / Развлекательные",Шансон ТВ (резерв 4)
 #EXTGRP:Музыкальные / Развлекательные
 http://hls.shansontv.cdnvideo.ru/shansontv/shansontv.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="U.ru@SD" tvg-name="Ю" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/9a74852002122594.png" group-title="Музыкальные / Развлекательные",Ю
@@ -1989,9 +1923,6 @@ http://stream.mcquack.net/184/index.m3u8
 #EXTINF:-1 tvg-id="EuropaPlusTV.ru@SD" tvg-name="Europa Plus TV" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/adf2177b49c65d79.png" group-title="Музыкальные / Развлекательные",Europa Plus TV (резерв 1)
 #EXTGRP:Музыкальные / Развлекательные
 https://fs.uplink.kz/europa_plus/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="EuropaPlusTV.ru@Belarus" tvg-name="Europa Plus TV Belarus" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/adf2177b49c65d79.png" group-title="Музыкальные / Развлекательные",Europa Plus TV Belarus
-#EXTGRP:Музыкальные / Развлекательные
-http://46.53.200.153:7777/play/EuropaPlus/index.m3u8
 #EXTINF:-1 tvg-id="FridayInternational.ru@Kazakhstan" tvg-name="Friday! International Kazakhstan" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/2aaf6c17fd997a19.png" group-title="Музыкальные / Развлекательные",Friday! International Kazakhstan
 #EXTGRP:Музыкальные / Развлекательные
 https://fs.uplink.kz/bolshaya_pyatnica/mono.m3u8?token=onlinetv
@@ -2025,16 +1956,13 @@ http://77.232.131.211/Rossiya24/index.m3u8
 #EXTINF:-1 tvg-id="Russia24.ru@HD" tvg-name="Россия 24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/caa875c9aa64c94e.png" group-title="HD Новостные",Россия 24 HD (резерв 5)
 #EXTGRP:HD Новостные
 https://stream.smotrim.ru/hls2/russia24_hd/playlist_5.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru@HD" tvg-name="Россия 24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/caa875c9aa64c94e.png" group-title="HD Новостные",Россия 24 HD (резерв 6)
-#EXTGRP:HD Новостные
-https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/index.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru@SD" tvg-name="Россия 24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/caa875c9aa64c94e.png" group-title="HD Новостные",Россия 24 HD (резерв 7)
+#EXTINF:-1 tvg-id="Russia24.ru@SD" tvg-name="Россия 24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/caa875c9aa64c94e.png" group-title="HD Новостные",Россия 24 HD (резерв 6)
 #EXTGRP:HD Новостные
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/1080p.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru@SD" tvg-name="Россия 24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/caa875c9aa64c94e.png" group-title="HD Новостные",Россия 24 HD (резерв 8)
+#EXTINF:-1 tvg-id="Russia24.ru@SD" tvg-name="Россия 24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/caa875c9aa64c94e.png" group-title="HD Новостные",Россия 24 HD (резерв 7)
 #EXTGRP:HD Новостные
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/0/russia24-hd/720p.m3u8
-#EXTINF:-1 tvg-id="Russia24.ru@SD" tvg-name="Россия 24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/caa875c9aa64c94e.png" group-title="HD Новостные",Россия 24 HD (резерв 9)
+#EXTINF:-1 tvg-id="Russia24.ru@SD" tvg-name="Россия 24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/caa875c9aa64c94e.png" group-title="HD Новостные",Россия 24 HD (резерв 8)
 #EXTGRP:HD Новостные
 https://stream.smotrim.ru/hls2/russia24nl_smotrim/playlist_5.m3u8
 #EXTINF:-1 tvg-id="RBKTV.ru@SD" tvg-name="РБК-ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/45e3ff1569038d7b.png" group-title="HD Новостные",РБК-ТВ HD
@@ -2202,16 +2130,13 @@ http://belnovosti.cdn.easyhoster.ru:8080/stream.m3u8
 #EXTINF:-1 tvg-id="BST.ru@SD" tvg-name="БСТ 24 (Братск)" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/11ee9ebe0d4d3868.png" group-title="HD Региональные",БСТ 24 (Братск) HD
 #EXTGRP:HD Региональные
 http://bst.bratsk.ru/hls/bst2/index.m3u8
-#EXTINF:-1 tvg-id="BugTV.by@SD" tvg-name="Буг-ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/9cc4a9239ef2e5d3.png" group-title="HD Региональные",Буг-ТВ HD
-#EXTGRP:HD Региональные
-http://46.53.200.153:7777/play/Bug_TV_HD/index.m3u8
 #EXTINF:-1 tvg-id="Vitebsk.by@SD" tvg-name="Витебск" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/e7e2ff30189cd361.png" group-title="HD Региональные",Витебск HD
 #EXTGRP:HD Региональные
 https://live.dc.beltelecom.by/vtv/vitebsk.stream/playlist.m3u8
 #EXTINF:-1 tvg-id="Vitebsk.by@SD" tvg-name="Витебск" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/e7e2ff30189cd361.png" group-title="HD Региональные",Витебск HD (резерв 1)
 #EXTGRP:HD Региональные
 https://flu.vtv.by/tvt-non-by/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-id="Volgograd24.ru@SD" tvg-name="Волгоград 24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/9768b2f6a0656142.png" group-title="HD Региональные",Волгоград 24 HD
+#EXTINF:-1 tvg-id="Volgograd24.ru" tvg-name="Волгоград 24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/9768b2f6a0656142.png" group-title="HD Региональные",Волгоград 24 HD
 #EXTGRP:HD Региональные
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/volgograd/russia1-hd/index.m3u8
 #EXTINF:-1 tvg-id="Gorodskoytelekanal.ru@SD" tvg-name="Городской телеканал" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/78dff536afe641e2.png" group-title="HD Региональные",Городской телеканал HD
@@ -2338,9 +2263,6 @@ http://88.212.15.50/live/test_bober/playlist.m3u8
 #EXTINF:-1 tvg-id="Vetta24.ru@SD" tvg-name="Ветта 24 (Пермь)" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/71417c5117f2b5d5.png" group-title="Региональные",Ветта 24 (Пермь)
 #EXTGRP:Региональные
 http://serv24.vintera.tv:8081/vetta/vetta_office/playlist.m3u8
-#EXTINF:-1 tvg-id="Vitebsk.by@SD" tvg-name="Витебск" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/e7e2ff30189cd361.png" group-title="Региональные",Витебск
-#EXTGRP:Региональные
-http://46.53.200.153:7777/play/a00h/index.m3u8
 #EXTINF:-1 tvg-id="GuberniaSamara.ru@SD" tvg-name="Губерния (Самара)" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/7ad64a180055320d.png" group-title="Региональные",Губерния (Самара)
 #EXTGRP:Региональные
 http://live.guberniatv.cdnvideo.ru/guberniatv/guberniatv.sdp/playlist.m3u8
