@@ -487,6 +487,9 @@ http://s7.merlive.am/Kinopremera/index.m3u8
 #EXTINF:-1 tvg-id="Kinopremyera.ru@HD" tvg-name="Кинопремьера" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/dd023cff183eb8ed.png" group-title="HD Кино и сериалы",Кинопремьера HD (резерв 2)
 #EXTGRP:HD Кино и сериалы
 https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="Kinopremyera.ru@HD" tvg-name="Кинопремьера" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/dd023cff183eb8ed.png" group-title="HD Кино и сериалы",Кинопремьера HD (резерв 3)
+#EXTGRP:HD Кино и сериалы
+http://185.121.1.163:8083/Kinopremyera/index.m3u8
 #EXTINF:-1 tvg-id="AmediaHit.ru@SD" tvg-name="Amedia Hit" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/bf72164914eb56ab.png" group-title="HD Кино и сериалы",Amedia Hit HD
 #EXTGRP:HD Кино и сериалы
 http://stream.mcquack.net/162/index.m3u8
@@ -665,6 +668,9 @@ http://s7.merlive.am/mosfilm/index.m3u8
 #EXTINF:-1 tvg-id="MosfilmGoldCollection.ru@SD" tvg-name="Мосфильм Золотая коллекция" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/bddc53883350ee2a.png" group-title="Кино и сериалы",Мосфильм Золотая коллекция (резерв 3)
 #EXTGRP:Кино и сериалы
 https://fs.uplink.kz/mosfilm/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="MosfilmGoldCollection.ru@SD" tvg-name="Мосфильм Золотая коллекция" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/bddc53883350ee2a.png" group-title="Кино и сериалы",Мосфильм Золотая коллекция (резерв 4)
+#EXTGRP:Кино и сериалы
+http://185.121.1.163:8083/Mosfilm/index.m3u8
 #EXTINF:-1 tvg-id="scifi.ru@SD" tvg-name=".sci-fi" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/eb656428317fbe45.png" group-title="Кино и сериалы",.sci-fi
 #EXTGRP:Кино и сериалы
 http://stream.mcquack.net/180/index.m3u8
@@ -725,6 +731,9 @@ https://fs.uplink.kz/viju_tv1000_russkoe/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="A2.ru@SD" tvg-name="А2" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f04690c7b43d34f5.png" group-title="Кино и сериалы",А2
 #EXTGRP:Кино и сериалы
 http://s7.merlive.am/Amedia2/index.m3u8
+#EXTINF:-1 tvg-id="A2.ru@SD" tvg-name="А2" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f04690c7b43d34f5.png" group-title="Кино и сериалы",А2 (резерв 1)
+#EXTGRP:Кино и сериалы
+http://58.147.140.106:8000/play/a0jj/index.m3u8
 #EXTINF:-1 tvg-id="Vremya.ru@SD" tvg-name="Время" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/26d910763d816065.png" group-title="Кино и сериалы",Время
 #EXTGRP:Кино и сериалы
 http://stream.mcquack.net/237/index.m3u8
@@ -743,6 +752,9 @@ http://stream.mcquack.net/236/index.m3u8
 #EXTINF:-1 tvg-id="Domkino.ru@SD" tvg-name="Дом кино" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ce992684f60561a7.png" group-title="Кино и сериалы",Дом кино (резерв 2)
 #EXTGRP:Кино и сериалы
 http://s7.merlive.am/Domkino/index.m3u8
+#EXTINF:-1 tvg-id="Domkino.ru@SD" tvg-name="Дом кино" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ce992684f60561a7.png" group-title="Кино и сериалы",Дом кино (резерв 3)
+#EXTGRP:Кино и сериалы
+http://185.121.1.163:8083/DomKino/index.m3u8
 #EXTINF:-1 tvg-id="Dorama.ru@SD" tvg-name="Дорама" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/728a10a592801505.png" group-title="Кино и сериалы",Дорама
 #EXTGRP:Кино и сериалы
 https://fs.uplink.kz/dorama/mono.m3u8?token=onlinetv
@@ -767,12 +779,18 @@ https://fs.uplink.kz/indiyskoe_kino/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="India.ru@SD" tvg-name="Индия" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/d3cd3f1ede8baad4.png" group-title="Кино и сериалы",Индия
 #EXTGRP:Кино и сериалы
 https://fs.uplink.kz/india/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="Kineko.ru@SD" tvg-name="Кинеко" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/480bbdbdf8e2367f.png" group-title="Кино и сериалы",Кинеко
+#EXTGRP:Кино и сериалы
+http://185.121.1.163:8083/Kineko/index.m3u8
 #EXTINF:-1 tvg-id="KinoTV.ru@SD" tvg-name="Кино ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f56eccc0c5a6a634.png" group-title="Кино и сериалы",Кино ТВ
 #EXTGRP:Кино и сериалы
 http://flussonic.linkintel.ru/kino-tv/index.m3u8
 #EXTINF:-1 tvg-id="KinoTV.ru@SD" tvg-name="Кино ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f56eccc0c5a6a634.png" group-title="Кино и сериалы",Кино ТВ (резерв 1)
 #EXTGRP:Кино и сериалы
 http://stream.mcquack.net/221/index.m3u8
+#EXTINF:-1 tvg-id="KinoTV.ru@SD" tvg-name="Кино ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f56eccc0c5a6a634.png" group-title="Кино и сериалы",Кино ТВ (резерв 2)
+#EXTGRP:Кино и сериалы
+http://185.121.1.163:8083/KinoTV/index.m3u8
 #EXTINF:-1 tvg-id="Kinokomedija.ru@SD" tvg-name="Кинокомедия" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/0ad897c20fa4a3d1.png" group-title="Кино и сериалы",Кинокомедия
 #EXTGRP:Кино и сериалы
 http://stream.mcquack.net/265/index.m3u8
@@ -782,12 +800,18 @@ http://s7.merlive.am/Kinokomedia/index.m3u8
 #EXTINF:-1 tvg-id="Kinokomedija.ru@SD" tvg-name="Кинокомедия" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/0ad897c20fa4a3d1.png" group-title="Кино и сериалы",Кинокомедия (резерв 2)
 #EXTGRP:Кино и сериалы
 https://fs.uplink.kz/kinokomedia/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="Kinoman.ru@SD" tvg-name="Киноман" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/3ff6a16c4f8ab11c.png" group-title="Кино и сериалы",Киноман
+#EXTGRP:Кино и сериалы
+http://185.121.1.163:8083/Kinoman/index.m3u8
 #EXTINF:-1 tvg-id="Kinomix.ru@SD" tvg-name="Киномикс" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/6165d735da923d8d.png" group-title="Кино и сериалы",Киномикс
 #EXTGRP:Кино и сериалы
 http://93.170.254.17/Kinomiks/index.m3u8
 #EXTINF:-1 tvg-id="Kinomix.ru@SD" tvg-name="Киномикс" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/6165d735da923d8d.png" group-title="Кино и сериалы",Киномикс (резерв 1)
 #EXTGRP:Кино и сериалы
 https://fs.uplink.kz/kinomix/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="Kinomix.ru@SD" tvg-name="Киномикс" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/6165d735da923d8d.png" group-title="Кино и сериалы",Киномикс (резерв 2)
+#EXTGRP:Кино и сериалы
+http://185.121.1.163:8083/Kinomiks/index.m3u8
 #EXTINF:-1 tvg-id="Kinopokaz.ru@SD" tvg-name="Кинопоказ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ede821d3932b083e.png" group-title="Кино и сериалы",Кинопоказ
 #EXTGRP:Кино и сериалы
 http://stream.mcquack.net/64/index.m3u8
@@ -812,6 +836,9 @@ http://s7.merlive.am/Kinosemya/index.m3u8
 #EXTINF:-1 tvg-id="Kinosemja.ru@SD" tvg-name="Киносемья" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ba245ffb326ae96e.png" group-title="Кино и сериалы",Киносемья (резерв 2)
 #EXTGRP:Кино и сериалы
 https://fs.uplink.kz/kinosemya/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="Kinosemja.ru@SD" tvg-name="Киносемья" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ba245ffb326ae96e.png" group-title="Кино и сериалы",Киносемья (резерв 3)
+#EXTGRP:Кино и сериалы
+http://185.121.1.163:8083/Kinosemya/index.m3u8
 #EXTINF:-1 tvg-id="Kinoseriya.ru@SD" tvg-name="Киносерия" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f5d732b816249c5d.png" group-title="Кино и сериалы",Киносерия
 #EXTGRP:Кино и сериалы
 https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
@@ -827,6 +854,9 @@ http://stream.mcquack.net/278/index.m3u8
 #EXTINF:-1 tvg-id="Kinouzhas.ru@SD" tvg-name="Киноужас" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/5e6e925ea372a8bd.png" group-title="Кино и сериалы",Киноужас (резерв 1)
 #EXTGRP:Кино и сериалы
 https://fs.uplink.kz/kinouzhas/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="Kinouzhas.ru@SD" tvg-name="Киноужас" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/5e6e925ea372a8bd.png" group-title="Кино и сериалы",Киноужас (резерв 2)
+#EXTGRP:Кино и сериалы
+http://185.121.1.163:8083/Kinouzhas/index.m3u8
 #EXTINF:-1 tvg-id="Komedia.ru@SD" tvg-name="Комедия" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/404cde068ae17d1f.png" group-title="Кино и сериалы",Комедия
 #EXTGRP:Кино и сериалы
 http://176.118.197.101/Komediya/index.m3u8
@@ -842,12 +872,18 @@ http://stream.mcquack.net/107/index.m3u8
 #EXTINF:-1 tvg-id="Muzhskoekino.ru@SD" tvg-name="Мужское кино" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/1a022e40c95066b6.png" group-title="Кино и сериалы",Мужское кино (резерв 1)
 #EXTGRP:Кино и сериалы
 https://fs.uplink.kz/muzhskoe_kino/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="Muzhskoekino.ru@SD" tvg-name="Мужское кино" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/1a022e40c95066b6.png" group-title="Кино и сериалы",Мужское кино (резерв 2)
+#EXTGRP:Кино и сериалы
+http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 tvg-id="Nashe.ru@HD" tvg-name="Наше" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/c9005f32d142eee6.png" group-title="Кино и сериалы",Наше
 #EXTGRP:Кино и сериалы
 http://stream.mcquack.net/217/index.m3u8
 #EXTINF:-1 tvg-id="NasheLubimoeKino.ru@SD" tvg-name="Наше Любимое Кино" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/8089e6dd13dd412c.png" group-title="Кино и сериалы",Наше Любимое Кино
 #EXTGRP:Кино и сериалы
 http://s7.merlive.am/lubimoekino/index.m3u8
+#EXTINF:-1 tvg-id="NasheNovoeKino.ru@SD" tvg-name="Наше новое кино" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/8206482cd6e57a59.png" group-title="Кино и сериалы",Наше новое кино
+#EXTGRP:Кино и сериалы
+http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 #EXTINF:-1 tvg-id="Nostalgia.ru@SD" tvg-name="Ностальгия" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/1c82cebf0b79c5a0.png" group-title="Кино и сериалы",Ностальгия
 #EXTGRP:Кино и сериалы
 http://176.118.197.101/Nostalgiya/index.m3u8
@@ -1198,9 +1234,6 @@ https://fs.uplink.kz/big_planet/mono.m3u8?token=onlinetv
 http://stream.mcquack.net/238/index.m3u8
 #EXTINF:-1 tvg-id="DaVinci.ru@SD" tvg-name="Da Vinci" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/13ce920912789318.png" group-title="Познавательные",Da Vinci (резерв 1)
 #EXTGRP:Познавательные
-http://s7.merlive.am/DaVinci/index.m3u8
-#EXTINF:-1 tvg-id="DaVinci.ru@SD" tvg-name="Da Vinci" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/13ce920912789318.png" group-title="Познавательные",Da Vinci (резерв 2)
-#EXTGRP:Познавательные
 https://fs.uplink.kz/da_vinci/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="FoodNetwork.ru@SD" tvg-name="Food Network" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/db8b2cdad86903b4.png" group-title="Познавательные",Food Network
 #EXTGRP:Познавательные
@@ -1251,6 +1284,9 @@ http://s7.merlive.am/avto24/index.m3u8
 #EXTINF:-1 tvg-id="Avto24.ru@SD" tvg-name="Авто24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/b89fbad12614d53b.png" group-title="Познавательные",Авто24 (резерв 2)
 #EXTGRP:Познавательные
 https://fs.uplink.kz/avto24/mono.m3u8?token=onlinetv
+#EXTINF:-1 tvg-id="Avto24.ru@SD" tvg-name="Авто24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/b89fbad12614d53b.png" group-title="Познавательные",Авто24 (резерв 3)
+#EXTGRP:Познавательные
+http://185.121.1.163:8083/Avto24/index.m3u8
 #EXTINF:-1 tvg-id="ART.ru@SD" tvg-name="АРТ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/1ee4e1897bf06496.png" group-title="Познавательные",АРТ
 #EXTGRP:Познавательные
 http://89.104.114.24:8080/art/index.m3u8
@@ -1434,22 +1470,13 @@ http://flussonic.linkintel.ru/Mult/index.m3u8
 #EXTINF:-1 tvg-id="Mult.ru@SD" tvg-name="Мульт" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/670a1ec107f3cab0.png" group-title="Детские",Мульт (резерв 1)
 #EXTGRP:Детские
 http://stream.mcquack.net/232/index.m3u8
-#EXTINF:-1 tvg-id="Mult.ru@HD" tvg-name="Мульт" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/670a1ec107f3cab0.png" group-title="Детские",Мульт (резерв 2)
-#EXTGRP:Детские
-http://s7.merlive.am/Mult/index.m3u8
 #EXTINF:-1 tvg-id="STSkids.ru@SD" tvg-name="СТС kids" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/41c4598da548fdfa.png" group-title="Детские",СТС kids
 #EXTGRP:Детские
 http://stream.mcquack.net/197/index.m3u8
-#EXTINF:-1 tvg-id="STSkids.ru@SD" tvg-name="СТС kids" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/41c4598da548fdfa.png" group-title="Детские",СТС kids (резерв 1)
-#EXTGRP:Детские
-http://s7.merlive.am/STSkids/index.m3u8
 #EXTINF:-1 tvg-id="O.ru@SD" tvg-name="О!" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/5b8a2e50807573fc.png" group-title="Детские",О!
 #EXTGRP:Детские
 http://stream.mcquack.net/60/index.m3u8
 #EXTINF:-1 tvg-id="Multilandia.ru@SD" tvg-name="Мультиландия" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/df894095fd348182.png" group-title="Детские",Мультиландия
-#EXTGRP:Детские
-http://s7.merlive.am/Multilandia/index.m3u8
-#EXTINF:-1 tvg-id="Multilandia.ru@SD" tvg-name="Мультиландия" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/df894095fd348182.png" group-title="Детские",Мультиландия (резерв 1)
 #EXTGRP:Детские
 https://fs.uplink.kz/multilandia/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Ani.ru@SD" tvg-name="Ani" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/45982967be4b4003.png" group-title="Детские",Ani
@@ -1491,9 +1518,6 @@ http://stream.mcquack.net/220/index.m3u8
 #EXTINF:-1 tvg-id="Nickelodeon.ru@SD" tvg-name="Nickelodeon Россия" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/c71bcc11cad199a1.png" group-title="Детские",Nickelodeon Россия
 #EXTGRP:Детские
 http://stream.mcquack.net/443/index.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.ru@SD" tvg-name="Nickelodeon Россия" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/c71bcc11cad199a1.png" group-title="Детские",Nickelodeon Россия (резерв 1)
-#EXTGRP:Детские
-http://s7.merlive.am/Nickelodeon/index.m3u8
 #EXTINF:-1 tvg-id="TiJi.ru@SD" tvg-name="TiJi" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/215d7b8df2cf45cf.png" group-title="Детские",TiJi
 #EXTGRP:Детские
 http://stream.mcquack.net/111/index.m3u8
@@ -1515,18 +1539,12 @@ http://s7.merlive.am/vgostyaxuskazki/index.m3u8
 #EXTINF:-1 tvg-id="Vgostyakhuskazki.ru@SD" tvg-name="В гостях у сказки" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/fadadfb0c32da2bf.png" group-title="Детские",В гостях у сказки (резерв 2)
 #EXTGRP:Детские
 https://fs.uplink.kz/v_gostyah_u_skazki/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="Detskimir.ru@SD" tvg-name="Детский мир" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/be54d8cafb1a5f0f.png" group-title="Детские",Детский мир
-#EXTGRP:Детские
-http://s7.merlive.am/DetskiMir/index.m3u8
 #EXTINF:-1 tvg-id="Mama.ru@SD" tvg-name="Мама" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/7d957a39b9cf50bb.png" group-title="Детские",Мама
 #EXTGRP:Детские
 http://stream.mcquack.net/79/index.m3u8
 #EXTINF:-1 tvg-id="Mama.ru@SD" tvg-name="Мама" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/7d957a39b9cf50bb.png" group-title="Детские",Мама (резерв 1)
 #EXTGRP:Детские
 http://flussonic.linkintel.ru/mama/index.m3u8
-#EXTINF:-1 tvg-id="Mama.ru@SD" tvg-name="Мама" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/7d957a39b9cf50bb.png" group-title="Детские",Мама (резерв 2)
-#EXTGRP:Детские
-http://s7.merlive.am/mama/index.m3u8
 #EXTINF:-1 tvg-id="Multimuzyka.ru@SD" tvg-name="Мультимузыка" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/620acbefbc628230.png" group-title="Детские",Мультимузыка
 #EXTGRP:Детские
 http://stream.mcquack.net/82/index.m3u8
@@ -1694,13 +1712,13 @@ http://s7.merlive.am/muztv/index.m3u8
 https://fs.uplink.kz/muz_tv/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="MuzTV.ru@SD" tvg-name="Муз-ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/4fb4e984ebd8a8e0.png" group-title="Музыкальные / Развлекательные",Муз-ТВ (резерв 6)
 #EXTGRP:Музыкальные / Развлекательные
+http://185.121.1.163:8083/MUZTV/index.m3u8
+#EXTINF:-1 tvg-id="MuzTV.ru@SD" tvg-name="Муз-ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/4fb4e984ebd8a8e0.png" group-title="Музыкальные / Развлекательные",Муз-ТВ (резерв 7)
+#EXTGRP:Музыкальные / Развлекательные
 https://streaming102.interskytech.com/live/618.m3u8
 #EXTINF:-1 tvg-id="RUTV.ru@SD" tvg-name="РУ.ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/b814585184131153.png" group-title="Музыкальные / Развлекательные",РУ.ТВ
 #EXTGRP:Музыкальные / Развлекательные
 http://stream.mcquack.net/109/index.m3u8
-#EXTINF:-1 tvg-id="RUTV.ru@SD" tvg-name="РУ.ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/b814585184131153.png" group-title="Музыкальные / Развлекательные",РУ.ТВ (резерв 1)
-#EXTGRP:Музыкальные / Развлекательные
-http://s7.merlive.am/RUTV/index.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Жара" tvg-logo="" group-title="Музыкальные / Развлекательные",Жара
 #EXTGRP:Музыкальные / Развлекательные
 http://stream.mcquack.net/386/index.m3u8
@@ -1740,6 +1758,9 @@ http://194.143.148.28:8080/RT_DOC/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGE.ru@SD" tvg-name="BRIDGE" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f77b81068479b48a.png" group-title="Музыкальные / Развлекательные",BRIDGE (резерв 2)
 #EXTGRP:Музыкальные / Развлекательные
 http://stream.mcquack.net/318/index.m3u8
+#EXTINF:-1 tvg-id="BRIDGE.ru@SD" tvg-name="BRIDGE" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f77b81068479b48a.png" group-title="Музыкальные / Развлекательные",BRIDGE (резерв 3)
+#EXTGRP:Музыкальные / Развлекательные
+http://58.147.140.106:8000/play/a0hw/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGEDeluxe.ru@HD" tvg-name="BRIDGE Deluxe" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/62713849bcf923f4.png" group-title="Музыкальные / Развлекательные",BRIDGE Deluxe
 #EXTGRP:Музыкальные / Развлекательные
 http://stream.mcquack.net/92/index.m3u8
@@ -1782,6 +1803,9 @@ https://live20.bozztv.com/akamaissh101/ssh101/vivarussia/playlist.m3u8
 #EXTINF:-1 tvg-id="A1.ru@SD" tvg-name="А1" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/96f87f2f7357878b.png" group-title="Музыкальные / Развлекательные",А1
 #EXTGRP:Музыкальные / Развлекательные
 http://s7.merlive.am/Amedia1/index.m3u8
+#EXTINF:-1 tvg-id="A1.ru@SD" tvg-name="А1" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/96f87f2f7357878b.png" group-title="Музыкальные / Развлекательные",А1 (резерв 1)
+#EXTGRP:Музыкальные / Развлекательные
+http://58.147.140.106:8000/play/a0ji/index.m3u8
 #EXTINF:-1 tvg-id="VoprosyiOtvety.ru@SD" tvg-name="Вопросы и ответы" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/5b06c29a09676fd5.png" group-title="Музыкальные / Развлекательные",Вопросы и ответы
 #EXTGRP:Музыкальные / Развлекательные
 http://stream.mcquack.net/76/index.m3u8
