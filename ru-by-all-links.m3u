@@ -189,6 +189,9 @@ https://hls.tv.3angels.ru/stream.m3u8
 #EXTINF:-1 tvg-id="HuzurTV.ru@SD" tvg-name="Хузур ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/c696e645ba220587.png" group-title="HD Федеральные",Хузур ТВ HD
 #EXTGRP:HD Федеральные
 https://hls-mycdn08724960135.cdnvideo.ru/mycdn08724960135/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="ChannelOne.ru@Europa" tvg-name="Первый канал Europa" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/80a23178bb9df2f1.png" group-title="HD Федеральные",Первый канал Europa HD
+#EXTGRP:HD Федеральные
+https://streaming.thestream.cyou/live/210-req_offset_28000000-req_window_0_v5.m3u8
 #EXTINF:-1 tvg-id="Belarus24.by@SD" tvg-name="Беларусь 24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ca90bc796db494c1.png" group-title="Федеральные",Беларусь 24
 #EXTGRP:Федеральные
 https://streaming.thestream.cyou/live/7003.m3u8
@@ -686,6 +689,75 @@ http://stream.mcquack.net/180/index.m3u8
 #EXTINF:-1 tvg-id="scifi.ru@SD" tvg-name=".sci-fi" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/eb656428317fbe45.png" group-title="Кино и сериалы",.sci-fi (резерв 1)
 #EXTGRP:Кино и сериалы
 http://s7.merlive.am/Sci-Fi/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAAmoral.ru@HD" tvg-name="ANTENNA Аморал" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/d701a2fd58fc4c9f.png" group-title="Кино и сериалы",ANTENNA Аморал
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/amoral/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAMartialArts.ru@HD" tvg-name="ANTENNA Боевые искусства" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/10012b384c9dc2e4.png" group-title="Кино и сериалы",ANTENNA Боевые искусства
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAWesterns.ru@HD" tvg-name="ANTENNA Вестерны" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/915dea450f9c753c.png" group-title="Кино и сериалы",ANTENNA Вестерны
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/vesterny/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAWar.ru@HD" tvg-name="ANTENNA Военные" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/b08183467b61a763.png" group-title="Кино и сериалы",ANTENNA Военные
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/voennye/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHollywoodClassics.ru@HD" tvg-name="ANTENNA Голливудская классика" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/2ff0bde34f9daee1.png" group-title="Кино и сериалы",ANTENNA Голливудская классика
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/gollivud-klassika/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNADetective.ru@HD" tvg-name="ANTENNA Детективы" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/6fa04c97e8c9c36d.png" group-title="Кино и сериалы",ANTENNA Детективы
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/detektivy/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHistoryMovies.ru@HD" tvg-name="ANTENNA История" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/66de4594af83444e.png" group-title="Кино и сериалы",ANTENNA История
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/istoriya/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNA2000sMovies.ru@HD" tvg-name="ANTENNA Кино 2000-х" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/8c4337c0d8e38268.png" group-title="Кино и сериалы",ANTENNA Кино 2000-х
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/2000s/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNA70sMovies.ru@HD" tvg-name="ANTENNA Кино 70-х" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/b7d73382eab25f1e.png" group-title="Кино и сериалы",ANTENNA Кино 70-х
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/70s/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNA80sMovies.ru@HD" tvg-name="ANTENNA Кино 80-х" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/d0c2988917a125ac.png" group-title="Кино и сериалы",ANTENNA Кино 80-х
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/80s/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAChinaHongKong.ru@HD" tvg-name="ANTENNA Китай и Гонконг" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/29f1c199ec724f92.png" group-title="Кино и сериалы",ANTENNA Китай и Гонконг
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/kitay/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAKoreanCinema.ru@HD" tvg-name="ANTENNA Корейское кино" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/9be8d539c7196c26.png" group-title="Кино и сериалы",ANTENNA Корейское кино
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/koreyskoe/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNACrime.ru@HD" tvg-name="ANTENNA Криминал" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/1861a51402ccfaa8.png" group-title="Кино и сериалы",ANTENNA Криминал
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/kriminal-film/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAMafiaGangsters.ru@HD" tvg-name="ANTENNA Мафия и гангстеры" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/041eb4eb49b799b4.png" group-title="Кино и сериалы",ANTENNA Мафия и гангстеры
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/mafiya/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAMonstersZombies.ru@HD" tvg-name="ANTENNA Монстры и зомби" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/6f228ae82fec3365.png" group-title="Кино и сериалы",ANTENNA Монстры и зомби
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/monstry/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAGermanCinema.ru@HD" tvg-name="ANTENNA Немецкое кино" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/998f45d1fa922857.png" group-title="Кино и сериалы",ANTENNA Немецкое кино
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/nemeckoe/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNANewReleases.ru@HD" tvg-name="ANTENNA Новинки" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f4247adc1d18ff63.png" group-title="Кино и сериалы",ANTENNA Новинки
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/novinki/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNANoir.ru@HD" tvg-name="ANTENNA Нуар" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/9b3cd9699bd47af5.png" group-title="Кино и сериалы",ANTENNA Нуар
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/noir/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAAdventure.ru@HD" tvg-name="ANTENNA Приключения" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/a419c7ec8cae017c.png" group-title="Кино и сериалы",ANTENNA Приключения
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/priklyucheniya/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHorror.ru@HD" tvg-name="ANTENNA Ужасы" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/57a188287f6dcdaf.png" group-title="Кино и сериалы",ANTENNA Ужасы
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/uzhasy/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNADisasterMovies.ru@HD" tvg-name="ANTENNA Фильмы-катастрофы" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/0c91338c43d5ef00.png" group-title="Кино и сериалы",ANTENNA Фильмы-катастрофы
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/katastrofy/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAFantasy.ru@HD" tvg-name="ANTENNA Фэнтези" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/2200309df2e50813.png" group-title="Кино и сериалы",ANTENNA Фэнтези
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/fentezi/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAEpicsLegends.ru@HD" tvg-name="ANTENNA Эпосы и легенды" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/858e93c5d835a8d4.png" group-title="Кино и сериалы",ANTENNA Эпосы и легенды
+#EXTGRP:Кино и сериалы
+https://live.antenna-tv.com/epos/index.m3u8
 #EXTINF:-1 tvg-id="Bollywood.ru@HD" tvg-name="Bollywood" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/9c05a0df726b3707.png" group-title="Кино и сериалы",Bollywood
 #EXTGRP:Кино и сериалы
 http://176.118.197.101/Bollywood_HD/index.m3u8
@@ -1512,6 +1584,15 @@ http://flussonic.linkintel.ru/Ani/index.m3u8
 #EXTINF:-1 tvg-id="Ani.ru@SD" tvg-name="Ani" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/45982967be4b4003.png" group-title="Детские",Ani (резерв 3)
 #EXTGRP:Детские
 http://s7.merlive.am/Ani/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAAnime.ru@HD" tvg-name="ANTENNA Аниме" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/001f94cb9b284a54.png" group-title="Детские",ANTENNA Аниме
+#EXTGRP:Детские
+https://live.antenna-tv.com/anime/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAKids.ru@HD" tvg-name="ANTENNA Детское кино" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/878c345aa3ede321.png" group-title="Детские",ANTENNA Детское кино
+#EXTGRP:Детские
+https://live.antenna-tv.com/detskoe/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNACartoons.ru@HD" tvg-name="ANTENNA Мультфильмы" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/c2a80fe0a72eee57.png" group-title="Детские",ANTENNA Мультфильмы
+#EXTGRP:Детские
+https://live.antenna-tv.com/multfilmy/index.m3u8
 #EXTINF:-1 tvg-id="BabyTime.ru@SD" tvg-name="Baby Time" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/10636ce0bd968e1a.png" group-title="Детские",Baby Time
 #EXTGRP:Детские
 http://178.134.1.158:8081/babytime/index.m3u8
@@ -1776,6 +1857,18 @@ http://tshift-1.telecoma.tv/8channel/index.m3u8
 #EXTINF:-1 tvg-id="Channel8.ru@SD" tvg-name="8 канал" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/d7ccc54557a666d9.png" group-title="Музыкальные / Развлекательные",8 канал (резерв 3)
 #EXTGRP:Музыкальные / Развлекательные
 http://v4.proofix.ru/okino-tv/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAFamily.ru@HD" tvg-name="ANTENNA Для всей семьи" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/4ff942f721b23c22.png" group-title="Музыкальные / Развлекательные",ANTENNA Для всей семьи
+#EXTGRP:Музыкальные / Развлекательные
+https://live.antenna-tv.com/dlya-semi/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAComedy.ru@HD" tvg-name="ANTENNA Комедии" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/5528e9dac027b01e.png" group-title="Музыкальные / Развлекательные",ANTENNA Комедии
+#EXTGRP:Музыкальные / Развлекательные
+https://live.antenna-tv.com/komedii/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAHorrorComedy.ru@HD" tvg-name="ANTENNA Комедии ужасов" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/d754fa0b9a4ceadc.png" group-title="Музыкальные / Развлекательные",ANTENNA Комедии ужасов
+#EXTGRP:Музыкальные / Развлекательные
+https://live.antenna-tv.com/komedii-uzhasov/index.m3u8
+#EXTINF:-1 tvg-id="ANTENNAActionComedy.ru@HD" tvg-name="ANTENNA Комедийные боевики" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/06f288d37785c41e.png" group-title="Музыкальные / Развлекательные",ANTENNA Комедийные боевики
+#EXTGRP:Музыкальные / Развлекательные
+https://live.antenna-tv.com/komedii-boeviki/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGE.ru@SD" tvg-name="BRIDGE" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f77b81068479b48a.png" group-title="Музыкальные / Развлекательные",BRIDGE
 #EXTGRP:Музыкальные / Развлекательные
 http://178.134.1.158:8081/BRIDGE/index.m3u8
