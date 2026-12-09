@@ -441,13 +441,10 @@ https://cdn4.skygo.mn/live/disk1/Channel_5/HLSv3-FTA/Channel_5.m3u8
 #EXTINF:-1 tvg-id="Channel5International.ru@SD" tvg-name="Пятый International" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/e55664cb0a58111b.png" group-title="Федеральные",Пятый International (резерв 1)
 #EXTGRP:Федеральные
 https://fs.uplink.kz/5_kanal/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="Kinopremyera.ru@SD" tvg-name="Кинопремьера" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/dd023cff183eb8ed.png" group-title="HD Кино и сериалы",Кинопремьера HD
-#EXTGRP:HD Кино и сериалы
-http://5.188.159.128:8070/KINOPREMIERA/index.m3u8
-#EXTINF:-1 tvg-id="Kinopremyera.ru@HD" tvg-name="Кинопремьера" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/dd023cff183eb8ed.png" group-title="HD Кино и сериалы",Кинопремьера HD (резерв 1)
+#EXTINF:-1 tvg-id="Kinopremyera.ru@HD" tvg-name="Кинопремьера" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/dd023cff183eb8ed.png" group-title="HD Кино и сериалы",Кинопремьера HD
 #EXTGRP:HD Кино и сериалы
 https://fs.uplink.kz/kinopremiera_hd/mono.m3u8?token=onlinetv
-#EXTINF:-1 tvg-id="Kinopremyera.ru@HD" tvg-name="Кинопремьера" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/dd023cff183eb8ed.png" group-title="HD Кино и сериалы",Кинопремьера HD (резерв 2)
+#EXTINF:-1 tvg-id="Kinopremyera.ru@HD" tvg-name="Кинопремьера" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/dd023cff183eb8ed.png" group-title="HD Кино и сериалы",Кинопремьера HD (резерв 1)
 #EXTGRP:HD Кино и сериалы
 http://185.121.1.163:8083/Kinopremyera/index.m3u8
 #EXTINF:-1 tvg-id="DomkinoPremium.ru@HD" tvg-name="Дом кино Премиум" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f3021a86a45c193e.png" group-title="HD Кино и сериалы",Дом кино Премиум HD
@@ -641,9 +638,6 @@ https://live.antenna-tv.com/epos/index.m3u8
 http://176.118.197.101/Bollywood_HD/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGEClassic.ru@SD" tvg-name="BRIDGE Classic" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ed64f4577bff5942.png" group-title="Кино и сериалы",BRIDGE Classic
 #EXTGRP:Кино и сериалы
-http://5.188.159.128:8070/Bridge_TV_Classic/index.m3u8
-#EXTINF:-1 tvg-id="BRIDGEClassic.ru@SD" tvg-name="BRIDGE Classic" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ed64f4577bff5942.png" group-title="Кино и сериалы",BRIDGE Classic (резерв 1)
-#EXTGRP:Кино и сериалы
 https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Cinema.ru@SD" tvg-name="Cinema" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/b599da4e29d318eb.png" group-title="Кино и сериалы",Cinema
 #EXTGRP:Кино и сериалы
@@ -737,9 +731,6 @@ https://fs.uplink.kz/kinomix/mono.m3u8?token=onlinetv
 http://185.121.1.163:8083/Kinomiks/index.m3u8
 #EXTINF:-1 tvg-id="Kinosvidanie.ru@SD" tvg-name="Киносвидание" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f640fa3505eed3eb.png" group-title="Кино и сериалы",Киносвидание
 #EXTGRP:Кино и сериалы
-http://5.188.159.128:8070/kinosvidanie/index.m3u8
-#EXTINF:-1 tvg-id="Kinosvidanie.ru@SD" tvg-name="Киносвидание" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f640fa3505eed3eb.png" group-title="Кино и сериалы",Киносвидание (резерв 1)
-#EXTGRP:Кино и сериалы
 https://fs.uplink.kz/kinosvidanie/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Kinosemja.ru@SD" tvg-name="Киносемья" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ba245ffb326ae96e.png" group-title="Кино и сериалы",Киносемья
 #EXTGRP:Кино и сериалы
@@ -822,9 +813,6 @@ https://fonstreams.mediacdn.ru/stream/fontvclear/playlist.m3u8
 #EXTINF:-1 tvg-id="FONTV.ru@HD" tvg-name="FON TV" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/9e80759e880acedf.png" group-title="HD Спортивные",FON TV HD (резерв 1)
 #EXTGRP:HD Спортивные
 https://fontvlive.mediacdn.ru/stream/fontv/playlist.m3u8
-#EXTINF:-1 tvg-id="UDAR.ru@SD" tvg-name="UDAR" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/bb158c17c0eab5c5.png" group-title="HD Спортивные",UDAR HD
-#EXTGRP:HD Спортивные
-http://5.188.159.128:8070/udar/index.m3u8
 #EXTINF:-1 tvg-id="AstrahanRuSport.ru@SD" tvg-name="Астрахань.Ru Sport" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/9943171e59021032.png" group-title="HD Спортивные",Астрахань.Ru Sport HD
 #EXTGRP:HD Спортивные
 https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8
@@ -1018,9 +1006,6 @@ https://fs.uplink.kz/lapki_live/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="Nano.ru@HD" tvg-name="Нано ТВ" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/0b42a7b32d8133fa.png" group-title="Познавательные",Нано ТВ
 #EXTGRP:Познавательные
 http://s1.tv-nano.com/Nano_rec/index.m3u8
-#EXTINF:-1 tvg-id="NTVMir.ru@SD" tvg-name="НТВ Мир" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/20398a5587e51e3d.png" group-title="Познавательные",НТВ Мир
-#EXTGRP:Познавательные
-http://5.188.159.128:8070/ntvmir_TV/index.m3u8
 #EXTINF:-1 tvg-id="OtkritiymirZdorove.ru@SD" tvg-name="Открытый мир. Здоровье" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ae38b0c835d445d2.png" group-title="Познавательные",Открытый мир. Здоровье
 #EXTGRP:Познавательные
 https://v4.proofix.ru/0mir/index.m3u8
@@ -1309,9 +1294,6 @@ https://fs.uplink.kz/zhara/mono.m3u8?token=onlinetv
 #EXTINF:-1 tvg-id="FONMusic.ru@SD" tvg-name="ТНТ Music" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/b29f4cfb460a0833.png" group-title="Музыкальные / Развлекательные",ТНТ Music
 #EXTGRP:Музыкальные / Развлекательные
 http://185.121.1.163:8083/THTMusic/index.m3u8
-#EXTINF:-1 tvg-id="red.ru@SD" tvg-name=".red" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/114361a5f1a541c6.png" group-title="Музыкальные / Развлекательные",.red
-#EXTGRP:Музыкальные / Развлекательные
-http://5.188.159.128:8070/RED/index.m3u8
 #EXTINF:-1 tvg-id="Channel8.ru@SD" tvg-name="8 канал" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/d7ccc54557a666d9.png" group-title="Музыкальные / Развлекательные",8 канал
 #EXTGRP:Музыкальные / Развлекательные
 http://45.11.139.43:8555/8kanal/index.m3u8
@@ -1345,9 +1327,6 @@ http://194.143.148.28:8080/RT_DOC/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGE.ru@SD" tvg-name="BRIDGE" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/f77b81068479b48a.png" group-title="Музыкальные / Развлекательные",BRIDGE (резерв 2)
 #EXTGRP:Музыкальные / Развлекательные
 http://58.147.140.106:8000/play/a0hw/index.m3u8
-#EXTINF:-1 tvg-id="BRIDGEHits.ru@SD" tvg-name="BRIDGE Hits" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/9ca7c4607247ccb9.png" group-title="Музыкальные / Развлекательные",BRIDGE Hits
-#EXTGRP:Музыкальные / Развлекательные
-http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
 #EXTINF:-1 tvg-id="BRIDGERock.ru@SD" tvg-name="BRIDGE Rock" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/ea11521251e4e75d.png" group-title="Музыкальные / Развлекательные",BRIDGE Rock
 #EXTGRP:Музыкальные / Развлекательные
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
@@ -1606,9 +1585,6 @@ https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
 #EXTINF:-1 tvg-id="Legendarnyy24.ru@SD" tvg-name="Легендарный 24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/48590a358a8a32d8.png" group-title="Новостные",Легендарный 24
 #EXTGRP:Новостные
 https://sevas.1tvcrimea.ru/legendarniy24.m3u8
-#EXTINF:-1 tvg-id="Mir24.ru@SD" tvg-name="Мир 24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/1c1f99de20a5ae9d.png" group-title="Новостные",Мир 24
-#EXTGRP:Новостные
-http://5.188.159.128:8070/mir_24/index.m3u8
 #EXTINF:-1 tvg-id="RBKTV.ru@SD" tvg-name="РБК (СПБ)" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/45e3ff1569038d7b.png" group-title="Новостные",РБК (СПБ)
 #EXTGRP:Новостные
 https://online-video.rbc.ru/spb/rbctv_spb.m3u8
