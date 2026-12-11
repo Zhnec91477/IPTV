@@ -1733,6 +1733,9 @@ http://95.46.208.8:24433/art
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTGRP:Региональные
 https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8
+#EXTINF:-1 tvg-id="TimelessDiziChannel.ru@SD" tvg-name="Timeless Dizi Channel Россия" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/70f3f218a335695c.png" group-title="Региональные",Timeless Dizi Channel Россия
+#EXTGRP:Региональные
+https://allinonereborn2.online/xc/index.php?id=293310
 #EXTINF:-1 tvg-id="AstrahanRuTV.ru@SD" tvg-name="Астрахань.Ru TV" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/7e8dc87d9a3cbef9.png" group-title="Региональные",Астрахань.Ru TV
 #EXTGRP:Региональные
 https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
