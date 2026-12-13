@@ -1696,6 +1696,9 @@ https://live.mediacdn.ru/sr1/sever/playlist.m3u8
 #EXTINF:-1 tvg-id="Sibir24.ru" tvg-name="Сибирь 24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/418f9d6e8927a1f8.png" group-title="HD Региональные",Сибирь 24 HD
 #EXTGRP:HD Региональные
 https://vgtrkregion-reg.cdnvideo.ru/vgtrk/novosibirsk/russia1-hd/index.m3u8
+#EXTINF:-1 tvg-id="Smotrim100Serial.ru@SD" tvg-name="Смотрим 100% Сериал" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/8d4bfcc2b8c0575d.png" group-title="HD Региональные",Смотрим 100% Сериал HD
+#EXTGRP:HD Региональные
+https://stream.smotrim.ru/hls3/fasttv10/playlist_1.m3u8
 #EXTINF:-1 tvg-id="Sochi24.ru@SD" tvg-name="Сочи 24" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/5e952c62961e2036.png" group-title="HD Региональные",Сочи 24 HD
 #EXTGRP:HD Региональные
 http://serv30.vintera.tv:8081/sochi/sochi24_tv/playlist.m3u8
@@ -1733,9 +1736,6 @@ http://95.46.208.8:24433/art
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 #EXTGRP:Региональные
 https://live-8knsk.cdnvideo.ru/8knsk/stream1/playlist.m3u8
-#EXTINF:-1 tvg-id="TimelessDiziChannel.ru@SD" tvg-name="Timeless Dizi Channel Россия" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/70f3f218a335695c.png" group-title="Региональные",Timeless Dizi Channel Россия
-#EXTGRP:Региональные
-https://allinonereborn2.online/xc/index.php?id=293310
 #EXTINF:-1 tvg-id="AstrahanRuTV.ru@SD" tvg-name="Астрахань.Ru TV" tvg-logo="https://raw.githubusercontent.com/Zhnec91477/IPTV/main/logos/7e8dc87d9a3cbef9.png" group-title="Региональные",Астрахань.Ru TV
 #EXTGRP:Региональные
 https://streaming.astrakhan.ru/astrakhanrulivehd/playlist.m3u8
